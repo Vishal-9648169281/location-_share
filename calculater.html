@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Share Location</title>
+</head>
+<body>
+
+<h2>Click the button to share your location</h2>
+
+<button onclick="shareLocation()" style="font-size:20px;padding:10px;">Share My Location</button>
+
+<script>
+function shareLocation() {
+    if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(function(position) {
+
+            let lat = position.coords.latitude;
+            let lon = position.coords.longitude;
+
+            // your whatsapp number (without +)
+            let phone = "919648169281";
+
+            let message = `My Location:%0ALat: ${lat}%0ALon: ${lon}%0Ahttps://www.google.com/maps?q=${lat},${lon}`;
+
+            // open WhatsApp
+            window.location.href = `https://wa.me/${phone}?text=${message}`;
+
+        }, function(error) {
+            alert("Please allow location permission.");
+        });
+    } else {
+        alert("Geolocation not supported.");
+    }
+}
+</script>
+
+</body>
+</html>

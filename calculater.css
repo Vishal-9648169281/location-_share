@@ -1,0 +1,21 @@
+
+* {border-size: 10px;
+ p {
+  margin-top: 100px;
+  margin-bottom: 2000px;
+  margin-right: 150px;
+  margin-left: 80px;
+}
+border-radius: 15px;
+border-color: red green blue rgb(0, 255, 136);
+}
+p {
+  color: yellow;
+  background-color: black;
+}
+p {
+  border-top-style: dotted;
+  border-right-style: solid;
+  border-bottom-style: dotted;
+  border-left-style: solid;
+}
